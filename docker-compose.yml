@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:15
+    container_name: postgres_quarkus
+    environment:
+      POSTGRES_USER: quarkus_user
+      POSTGRES_PASSWORD: quarkus_password
+      POSTGRES_DB: libdoctor-db
+    ports:
+      - "5432:5432"
